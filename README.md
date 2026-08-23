@@ -12,4 +12,4 @@
 2. Clone this repository or download the python file.
 3. Run the script in your terminal:
    ```bash
-   python hangman.py
+   HangmanGame.py
